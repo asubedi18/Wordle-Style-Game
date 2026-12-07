@@ -22,7 +22,7 @@ An interactive word-guessing game built using HTML, CSS, and JavaScript. The goa
 •Responsive and user-friendly interface
 
 # Live demo 
-Click here to play the game 🎮
+Click here to play the game 🎮(https://asubedi18.github.io/Wordle-Style-Game/)
 
 # Technologies Used
 •HTML — Website structure
