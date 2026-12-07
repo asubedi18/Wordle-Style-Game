@@ -35,9 +35,11 @@ Click here to play the game 🎮(https://asubedi18.github.io/Wordle-Style-Game/)
 
 # Difficulty levels 
 Difficulty                    Attempts 
-Easy                           8
-Medium                         6 
-Hard                           4 
+•Easy                           8
+
+•Medium                         6 
+
+•Hard                           4 
 
 
 
