@@ -1,10 +1,10 @@
-# Wordle-Style-Game
+# 🎯 Wordle-Style-Game
 
-# Project Overview
+# 📌 Project Overview
 
 An interactive word-guessing game built using HTML, CSS, and JavaScript. The goal of the game is to guess a five-letter word within six attempts. After each guess, the game provides color-coded feedback to help players identify the correct letters. 
 
-# Features 
+# ✨ Features 
 •Three difficulty levels: Easy, Medium, and Hard
 
 •Interactive and user-friendly interface
@@ -21,10 +21,10 @@ An interactive word-guessing game built using HTML, CSS, and JavaScript. The goa
 
 •Responsive and user-friendly interface
 
-# Live demo 
+# 🎮 Live demo 
 Click here to play the game 🎮(https://asubedi18.github.io/Wordle-Style-Game/)
 
-# Technologies Used
+# 💻Technologies Used
 •HTML — Website structure
 
 •CSS — Design and layout
@@ -35,16 +35,16 @@ Click here to play the game 🎮(https://asubedi18.github.io/Wordle-Style-Game/)
 
 # Difficulty levels 
 Difficulty                    Attempts 
-•Easy                           8
+•🟢Easy                           8
 
-•Medium                         6 
+•🟡Medium                         6 
 
-•Hard                           4 
-
-
+•🔴Hard                           4 
 
 
-# Project Structure 
+
+
+# 📂 Project Structure 
 word-guessing-game/
 ├── index.html
 ├── style.css
@@ -54,7 +54,7 @@ word-guessing-game/
 │   └── words.json
 └── screenshots/
 
-# Skills Demonstrated 
+# 🛠️ Skills Demonstrated 
 •Front-end web development
 
 •JavaScript programming
