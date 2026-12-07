@@ -6,10 +6,15 @@ An interactive word-guessing game built using HTML, CSS, and JavaScript. The goa
 
 # Features 
 •Interactive and user-friendly interface
+
 •Six attempts to guess the correct word
+
 •Color-coded feedback for each letter
+
 •Keyboard input and Enter key support
+
 •Restart option to begin a new game
+
 •Random word selection from a JSON dataset
 
 # Live demo 
@@ -17,8 +22,11 @@ Click here to play the game 🎮
 
 # Technologies Used
 •HTML — Website structure
+
 •CSS — Design and layout
+
 •JavaScript — Game logic and user interaction
+
 •JSON — Word storage and retrieval
 
 # Project Structure 
